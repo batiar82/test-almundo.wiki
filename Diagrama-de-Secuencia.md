@@ -1,0 +1,1 @@
+![Diagrama de secuencia](https://github.com/batiar82/test-almundo/blob/master/docs/sequence.png?raw=true)
