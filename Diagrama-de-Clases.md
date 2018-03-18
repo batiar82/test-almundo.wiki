@@ -1,0 +1,1 @@
+![Diagrama de clases](https://github.com/batiar82/test-almundo/raw/master/docs/classDiagram.png)
