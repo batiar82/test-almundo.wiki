@@ -2,7 +2,7 @@
 * > Dar alguna solución sobre qué pasa con una llamada cuando no
 hay ningún empleado libre :
 
-Cuando no quedan empleados libres el dispatcher tiene una estrategia de espera de un segundo antes de volver a pedirle a la base otro empleado.
+Cuando no quedan empleados libres el dispatcher tiene una estrategia de espera de un segundo antes de volver a pedirle a la base otro empleado. Se puede usar el método setWaitTime(int) del dispatcher para cambiar la cantidad de segundos que se debe esperar por un empleado libre.
 
 * > Dar alguna solución sobre qué pasa con una llamada cuando
 entran más de 10 llamadas concurrentes:
