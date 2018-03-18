@@ -3,3 +3,4 @@ Casos de uso:
 * Realizacion de una llamada: El dispatcher debe recibir las llamadas mediante un metodo dispatchCall, luego le asignara un empleado a la misma y por ultimo la pondra en una cola para su atencion. Debe ser posible especificar el tiempo de duracion de cada llamada.
 * Finalizacion de un dispatcher: Por ultimo se debe avisar al dispatcher que no se van a generar nuevas llamadas permitiendo asi la liberacion de recursos.
 
+![Diagrama Casos de uso](https://github.com/batiar82/test-almundo/blob/master/docs/diagrama%20de%20casos%20de%20uso.png?raw=true)
