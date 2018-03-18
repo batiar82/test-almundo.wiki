@@ -12,7 +12,7 @@ Cuando entran mas de 10 llamadas se puede cambiar el tamaño de la cola en el di
 * > Agregar los tests unitarios que se crean convenientes.
 
 En src/test/java se encuentran los tests unitarios.
-Se incluye un test de prueba para la cola de empleados y que verifica que los mismos salgan por rango, garantizando que si existe un operador libre, sea elegido por sobre los supervisores y los directores.
+Se incluye un test de prueba para la cola de empleados y que verifica que los mismos salgan por rango, garantizando que si existe un operador libre, sea elegido por sobre los supervisores y los directores. Un daoTest para probar que la dao crea los empleados y devuelve un Operador primero. Un testThread para probar que las llamadas corren en threads.
 * > Agregar documentación de código.
 
 Las clases se encuentran documentadas y se pueden generar los javadoc correspondientes (en eclipse desde project -> generate javadoc)
