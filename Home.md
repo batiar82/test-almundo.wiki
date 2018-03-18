@@ -17,6 +17,8 @@ Por defecto se crean 10 empleados manejados por la dao MemoryEmployeeDaoImpl
 ```
 dispatcher.dispatchCall(call);
 ```
+Por consola se puede ver el procesamiento de las llamadas logueadas. Loguear con DEBUG en log4j.properties para mas detalle.
+
 * Una vez finalizado el procesado de llamadas terminar el dispatcher con shutdown:
 ```
 dispatcher.shutdown();
