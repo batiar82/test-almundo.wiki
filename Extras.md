@@ -1,0 +1,17 @@
+### Extras
+* > Dar alguna solución sobre qué pasa con una llamada cuando no
+hay ningún empleado libre :
+
+Cuando no quedan empleados libres el dispatcher tiene una estrategia de espera de un segundo antes de volver a pedirle a la base otro empleado.
+
+* > Dar alguna solución sobre qué pasa con una llamada cuando
+entran más de 10 llamadas concurrentes:
+
+Cuando entran mas de 10 llamadas se puede cambiar el tamaño de la cola en el dispatcher, aunque siempre dependerá de que exista un empleado libre para atenderla.
+
+* > Agregar los tests unitarios que se crean convenientes.
+
+Se incluye un test de prueba para la cola de empleados y que verifica que los mismos salgan por rango, garantizando que si existe un operador libre, sea elegido por sobre los supervisores y los directores.
+* > Agregar documentación de código.
+
+Las clases se encuentran documentadas y se pueden generar los javadoc correspondientes (en eclipse desde project -> generate javadoc)
